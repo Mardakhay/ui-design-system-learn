@@ -14,7 +14,7 @@ A single-file interactive HTML guide that teaches the basics of UI kits and desi
 
 ## Files
 
-- `ui-design-system-learn-fixed.html` — the interactive guide
+- `ui-design-system-learn.html` — the interactive guide
 - `README.md` — project overview and usage notes
 
 ## How to use
